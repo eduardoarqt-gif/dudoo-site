@@ -18,7 +18,7 @@
   var WHATSAPP = 'https://wa.me/5548984212410?text=' + encodeURIComponent('Quero saber mais sobre o Dudoo');
   var COR_PADRAO = '#7E6A3F';
   var ESCOLHAS = [
-    ['Dudoo Arq', 'Dudoo Arq (escritório de arquitetura)', 'duda-arquitetura'],
+    ['Dudoo Arq', 'Dudoo Arq (escritório de arquitetura ou engenharia)', 'duda-arquitetura'],
     ['Dudoo Lite', 'Dudoo Lite (qualquer negócio de serviço)', 'duda-lite-generico'],
     ['Dudoo Trips', 'Dudoo Trips (viagens)', 'dudoo-trips-site'],
     ['Dudoo', 'Ainda não sei', 'dudoo-site-inicio']
