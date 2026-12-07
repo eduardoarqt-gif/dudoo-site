@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://dudoo.app.br/lite/baixar/"><script data-goatcounter="https://dudoo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<title>Baixar o Dudoo Lite</title>
+<link rel="icon" href="/baixar/logo-dudoo-lite.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&family=Sora:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* Mesmo visual das páginas do Dudoo Lite (ex.: /lite/advocacia/), sempre no modo claro. */
+  :root {
+    --bg:#F7F4EC; --surface:#FFFFFF; --surface-2:#EFEAD9; --border:#DCD3B9; --text:#201F1D; --text-secondary:#67635A; --text-tertiary:#8C887C;
+    --accent:#3E6478; --accent-hover:#325267; --accent-ink:#FAFBFC; --alert:#9A7526; --grid-line:rgba(32,31,29,0.06);
+    --shadow:0 1px 2px rgba(32,31,29,0.06), 0 8px 24px -12px rgba(32,31,29,0.18);
+    --font-display:"Jost","Century Gothic",sans-serif; --font-body:"Sora","Segoe UI",sans-serif; --font-mono:"JetBrains Mono","SFMono-Regular",monospace;
+  }
+  * { box-sizing:border-box; }
+  html { color-scheme:light; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:var(--font-body); line-height:1.55; -webkit-font-smoothing:antialiased; }
+  h1,h2,h3 { font-family:var(--font-display); text-wrap:balance; letter-spacing:-0.01em; margin:0; }
+  a { color:inherit; }
+  .wrap { max-width:1080px; margin:0 auto; padding:0 28px; }
+  .nav { position:sticky; top:0; z-index:40; background:color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter:blur(10px); border-bottom:1px solid var(--border); }
+  .nav-inner { max-width:1080px; margin:0 auto; padding:16px 28px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .nav-mark { display:flex; align-items:center; gap:10px; font-family:var(--font-display); font-weight:600; font-size:19px; letter-spacing:0.03em; text-decoration:none; }
+  .nav-mark span { color:var(--text-tertiary); font-weight:400; }
+  .nav-mark img { border-radius:22%; }
+  .nav-cta { font-family:var(--font-mono); font-size:11.5px; letter-spacing:0.1em; text-transform:uppercase; padding:9px 16px; border:1px solid var(--border); border-radius:3px; text-decoration:none; transition:border-color .15s, background .15s; }
+  .nav-cta:hover { border-color:var(--accent); background:var(--surface); }
+  .blueprint { background-image:linear-gradient(var(--grid-line) 1px, transparent 1px), linear-gradient(90deg, var(--grid-line) 1px, transparent 1px); background-size:44px 44px; }
+  .hero { padding:72px 0 60px; border-bottom:1px solid var(--border); }
+  .eyebrow { font-family:var(--font-mono); font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:var(--text-tertiary); margin-bottom:18px; }
+  .hero h1 { font-size:clamp(44px, 8vw, 84px); font-weight:600; line-height:0.95; }
+  .slogan { font-family:var(--font-display); font-weight:300; font-size:clamp(20px, 2.6vw, 28px); color:var(--accent); margin:14px 0 0; }
+  .versao { display:inline-block; margin-top:22px; font-family:var(--font-mono); font-size:11.5px; letter-spacing:0.1em; text-transform:uppercase; padding:6px 12px; border:1px solid var(--border); border-radius:3px; background:var(--surface); color:var(--text-secondary); }
+  .versao[hidden] { display:none; }
+  section { padding:64px 0; }
+  .tag { display:inline-flex; align-items:center; gap:10px; font-family:var(--font-mono); font-size:11.5px; letter-spacing:0.14em; text-transform:uppercase; color:var(--accent); margin-bottom:22px; }
+  .tag::before { content:""; width:22px; height:1px; background:var(--accent); }
+  .opcoes { display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; }
+  .opcao { position:relative; display:flex; flex-direction:column; background:var(--surface); border:1px solid var(--border); border-radius:6px; padding:26px 24px 24px; box-shadow:var(--shadow); }
+  .opcao.destaque { border-color:var(--accent); }
+  .selo { position:absolute; top:-11px; left:20px; font-family:var(--font-mono); font-size:10.5px; letter-spacing:0.12em; text-transform:uppercase; background:var(--accent); color:var(--accent-ink); padding:3px 10px; border-radius:3px; }
+  .selo[hidden] { display:none; }
+  .arquivo { font-family:var(--font-mono); font-size:11px; letter-spacing:0.1em; text-transform:uppercase; color:var(--text-tertiary); margin:0 0 10px; }
+  .arquivo[hidden] { display:none; }
+  .icone { width:38px; height:38px; color:var(--accent); margin-bottom:14px; }
+  .opcao h3 { font-size:22px; font-weight:600; }
+  .opcao p { color:var(--text-secondary); font-size:14px; margin:6px 0 20px; flex:1; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; font-family:var(--font-mono); font-size:12.5px; letter-spacing:0.09em; text-transform:uppercase; padding:14px 22px; border-radius:3px; text-decoration:none; background:var(--accent); color:var(--accent-ink); border:1px solid transparent; transition:transform .15s ease, background .15s; }
+  .btn:hover { background:var(--accent-hover); transform:translateY(-1px); }
+  .aviso { margin:22px 0 0; font-size:13px; color:var(--alert); }
+  .aviso[hidden] { display:none; }
+  .ajuda { margin-top:22px; font-size:13.5px; color:var(--text-secondary); max-width:720px; }
+  .passos { display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; counter-reset:passo; }
+  .passo { background:var(--surface-2); border:1px solid var(--border); border-radius:6px; padding:22px 22px 20px; }
+  .passo::before { counter-increment:passo; content:"0" counter(passo); font-family:var(--font-mono); font-size:12px; letter-spacing:0.14em; color:var(--accent); }
+  .guia-passos svg { width:100%; height:auto; display:block; margin:10px 0 12px; }
+  .guia-passos .passo p { font-size:13px; }
+  .passo h3 { font-size:19px; margin:8px 0 6px; }
+  .passo p { margin:0; font-size:14px; color:var(--text-secondary); }
+  footer { padding:44px 0 56px; border-top:1px solid var(--border); }
+  .footer-grid { display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:24px; }
+  .footer-mark { display:flex; align-items:center; gap:8px; font-family:var(--font-display); font-weight:600; font-size:18px; }
+  .footer-mark span { color:var(--text-tertiary); font-weight:400; }
+  .footer-mark img { border-radius:22%; }
+  .footer-desc { color:var(--text-tertiary); font-size:12.5px; margin-top:6px; max-width:340px; }
+  .footer-links { font-family:var(--font-mono); font-size:11px; color:var(--text-tertiary); text-align:right; }
+  .footer-links a { text-decoration:none; border-bottom:1px solid var(--border); }
+  .passos.requisitos { grid-template-columns:1fr; }
+  .cartao-requisito { background:var(--surface); border:1px solid var(--border); border-radius:6px; padding:22px 22px 20px; }
+  .cartao-requisito h3 { font-size:19px; margin:0 0 12px; }
+  .cartao-requisito ul { margin:0; padding-left:18px; font-size:14px; color:var(--text-secondary); }
+  .cartao-requisito li { margin:0 0 6px; }
+  @media (max-width:820px) { .passos.requisitos, .opcoes, .passos { grid-template-columns:1fr; } .hero { padding:52px 0 44px; } }
+</style></head>
+<body>
+<nav class="nav"><div class="nav-inner">
+  <a class="nav-mark" href="https://dudoo.app.br/lite/" title="Voltar ao site do Dudoo Lite"><img src="/baixar/logo-dudoo-lite.png" width="30" height="30" alt="Dudoo"> Dudoo<span>Lite</span></a>
+  <a class="nav-cta" href="https://dudoo.app.br/lite/" title="Conhecer o Dudoo Lite">Conhecer o Dudoo Lite</a>
+</div></nav>
+
+<header class="hero blueprint"><div class="wrap">
+  <div class="eyebrow">Download</div>
+  <h1>Baixar o Dudoo Lite</h1>
+  <p class="slogan">Escolha a versão do seu computador.</p>
+  <span class="versao" id="versao" hidden></span>
+</div></header>
+
+<section><div class="wrap">
+  <span class="tag">Escolha o seu computador</span>
+  <div class="opcoes">
+    <div class="opcao" id="cartao-windows">
+      <span class="selo" hidden>Recomendado para você</span>
+      <svg class="icone" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM11.5 4.4L21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
+      <h3>Windows</h3>
+      <p>Para computadores com Windows 10 ou 11. Baixa o instalador, que já cria o atalho na área de trabalho.</p>
+      <p class="arquivo" id="versao-windows" hidden></p>
+      <a class="btn" id="baixar-windows" href="https://github.com/eduardoarqt-gif/Dudoo-Lite-releases/releases/latest" title="Baixa o instalador do Dudoo Lite para Windows">Baixar para Windows</a>
+    </div>
+    <div class="opcao" id="cartao-mac-apple">
+      <span class="selo" hidden>Recomendado para você</span>
+      <svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>
+      <h3>Mac com chip Apple</h3>
+      <p>M1, M2, M3 ou M4: os Macs mais novos, de 2020 em diante.</p>
+      <p class="arquivo" id="versao-mac-apple" hidden></p>
+      <a class="btn" id="baixar-mac-apple" href="https://github.com/eduardoarqt-gif/Dudoo-Lite-releases/releases/latest" title="Baixa o Dudoo Lite para Mac com chip Apple (M1, M2, M3 ou M4)">Baixar para Mac Apple</a>
+    </div>
+    <div class="opcao" id="cartao-mac-intel">
+      <span class="selo" hidden>Recomendado para você</span>
+      <svg class="icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>
+      <h3>Mac com processador Intel</h3>
+      <p>Os Macs mais antigos, anteriores a 2020.</p>
+      <p class="arquivo" id="versao-mac-intel" hidden></p>
+      <a class="btn" id="baixar-mac-intel" href="https://github.com/eduardoarqt-gif/Dudoo-Lite-releases/releases/latest" title="Baixa o Dudoo Lite para Mac com processador Intel">Baixar para Mac Intel</a>
+    </div>
+  </div>
+  <p class="aviso" id="aviso-mac" hidden></p>
+  <p class="ajuda"><strong>Não sabe qual Mac você tem?</strong> No menu Apple (a maçã, no canto da tela), abra <strong>Sobre este Mac</strong>: se aparecer "Chip Apple M1, M2, M3 ou M4", use o Mac com chip Apple; se aparecer "Intel", use o Mac com processador Intel.</p>
+  <div id="guia-aviso" style="margin-top:34px">
+    <span class="tag">Apareceu um aviso ao baixar ou abrir?</span>
+    <p class="ajuda" style="margin-top:10px">É normal: o Dudoo Lite é um programa novo e ainda tem poucos downloads, então o navegador e o Windows pedem a sua confirmação. Siga os 3 passos abaixo (os desenhos mostram onde clicar, o círculo vermelho marca o clique).</p>
+    <div class="passos guia-passos">
+
+      <div class="passo">
+        <h3>Manter o download</h3>
+        <svg viewBox="0 0 320 200" role="img" aria-label="Painel de downloads do Edge: clicar nos três pontinhos ao lado do download e escolher Manter" xmlns="http://www.w3.org/2000/svg">
+          <rect x="1" y="1" width="318" height="198" rx="8" fill="#fff" stroke="#DCD3B9"/>
+          <text x="16" y="28" font-size="13" font-weight="700" fill="#201F1D" font-family="Segoe UI,Arial,sans-serif">Downloads</text>
+          <rect x="12" y="40" width="296" height="74" rx="6" fill="#EFEAD9"/>
+          <path d="M26 56l7-3 7 3v6c0 5-3 8-7 10-4-2-7-5-7-10z" fill="none" stroke="#67635A" stroke-width="1.5"/>
+          <text x="48" y="58" font-size="10.5" fill="#201F1D" font-family="Segoe UI,Arial,sans-serif">Dudoo-Lite-Instalador.exe normalmente</text>
+          <text x="48" y="72" font-size="10.5" fill="#201F1D" font-family="Segoe UI,Arial,sans-serif">não é baixado. Verifique se você confia</text>
+          <text x="48" y="86" font-size="10.5" fill="#201F1D" font-family="Segoe UI,Arial,sans-serif">antes de abri-lo.</text>
+                    <text x="283" y="66" font-size="18" fill="#201F1D" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">&#8943;</text>
+          <circle cx="283" cy="60" r="15" fill="none" stroke="#C0392B" stroke-width="2.5"/>
+          <rect x="198" y="84" width="104" height="26" rx="5" fill="#fff" stroke="#DCD3B9"/>
+          <text x="250" y="101" font-size="11" fill="#201F1D" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" font-weight="700">Manter</text>
+          <rect x="199" y="85" width="102" height="24" rx="4" fill="none" stroke="#C0392B" stroke-width="2"/>
+          <text x="160" y="150" font-size="12" fill="#67635A" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">Clique nos três pontinhos</text>
+          <text x="160" y="168" font-size="12" fill="#67635A" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">e depois em "Manter".</text>
+        </svg>
+        <p>No Edge ou no Chrome, ao lado do download.</p>
+      </div>
+
+      <div class="passo">
+        <h3>Manter mesmo assim</h3>
+        <svg viewBox="0 0 320 200" role="img" aria-label="Janela Verifique se você confia: não clicar em Excluir, clicar na setinha ao lado e escolher Manter mesmo assim" xmlns="http://www.w3.org/2000/svg">
+          <rect x="1" y="1" width="318" height="198" rx="8" fill="#fff" stroke="#DCD3B9"/>
+          <text x="16" y="26" font-size="12" font-weight="700" fill="#201F1D" font-family="Segoe UI,Arial,sans-serif">Verifique se você confia</text>
+          <text x="16" y="41" font-size="12" font-weight="700" fill="#201F1D" font-family="Segoe UI,Arial,sans-serif">em Dudoo-Lite-Instalador.exe</text>
+          <text x="16" y="62" font-size="9.5" fill="#67635A" font-family="Segoe UI,Arial,sans-serif">O Microsoft Defender SmartScreen não pode verificar</text>
+          <text x="16" y="75" font-size="9.5" fill="#67635A" font-family="Segoe UI,Arial,sans-serif">se este arquivo é seguro, pois não é normalmente baixado.</text>
+          <text x="16" y="100" font-size="10.5" fill="#201F1D" font-family="Segoe UI,Arial,sans-serif">Cancelar</text>
+          <rect x="150" y="86" width="86" height="28" rx="4" fill="#0F6CBD"/>
+          <text x="180" y="104" font-size="11.5" fill="#fff" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">Excluir</text>
+          <rect x="236" y="86" width="26" height="28" rx="4" fill="#0F6CBD"/>
+          <path d="M243 98l6 6 6-6" fill="none" stroke="#fff" stroke-width="2"/>
+          <line x1="150" y1="84" x2="236" y2="116" stroke="#C0392B" stroke-width="2.5"/><line x1="236" y1="84" x2="150" y2="116" stroke="#C0392B" stroke-width="2.5"/>
+          <circle cx="249" cy="100" r="17" fill="none" stroke="#C0392B" stroke-width="2.5"/>
+          <rect x="168" y="120" width="140" height="26" rx="5" fill="#fff" stroke="#DCD3B9"/>
+          <rect x="169" y="121" width="138" height="24" rx="4" fill="none" stroke="#C0392B" stroke-width="2"/>
+          <text x="238" y="137" font-size="11" font-weight="700" fill="#201F1D" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">Manter mesmo assim</text>
+          <text x="160" y="170" font-size="12" fill="#67635A" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">NÃO clique em "Excluir": clique na</text>
+          <text x="160" y="187" font-size="12" fill="#67635A" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">setinha ao lado e em "Manter mesmo assim".</text>
+        </svg>
+        <p>O botão azul grande apaga o arquivo; a opção certa fica escondida na setinha.</p>
+      </div>
+
+      <div class="passo">
+        <h3>Executar assim mesmo</h3>
+        <svg viewBox="0 0 320 200" role="img" aria-label="Janela O Windows protegeu o computador: clicar em Mais informações e depois em Executar assim mesmo" xmlns="http://www.w3.org/2000/svg">
+          <rect x="1" y="1" width="318" height="198" rx="8" fill="#fff" stroke="#DCD3B9"/>
+          <rect x="14" y="12" width="292" height="124" rx="3" fill="#0F5FA8"/>
+          <text x="26" y="34" font-size="13" font-weight="700" fill="#fff" font-family="Segoe UI,Arial,sans-serif">O Windows protegeu o computador</text>
+          <text x="26" y="52" font-size="8.5" fill="#fff" font-family="Segoe UI,Arial,sans-serif">O Microsoft Defender SmartScreen impediu que um aplicativo</text>
+          <text x="26" y="63" font-size="8.5" fill="#fff" font-family="Segoe UI,Arial,sans-serif">não reconhecido fosse iniciado.</text>
+          <text x="26" y="80" font-size="9.5" fill="#fff" font-family="Segoe UI,Arial,sans-serif" text-decoration="underline">Mais informações</text>
+          <rect x="20" y="68" width="92" height="17" rx="4" fill="none" stroke="#FFD2CC" stroke-width="2.5"/>
+          <rect x="112" y="104" width="108" height="20" fill="#fff" fill-opacity=".92"/>
+          <text x="166" y="118" font-size="9" fill="#201F1D" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" font-weight="700">Executar assim mesmo</text>
+          <rect x="224" y="104" width="76" height="20" fill="#fff" fill-opacity=".92"/>
+          <text x="262" y="118" font-size="9" fill="#201F1D" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">Não executar</text>
+          <rect x="110" y="102" width="112" height="24" rx="3" fill="none" stroke="#FFD2CC" stroke-width="2.5"/>
+          <text x="160" y="156" font-size="12" fill="#67635A" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">Clique em "Mais informações": só então</text>
+          <text x="160" y="173" font-size="12" fill="#67635A" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">aparece "Executar assim mesmo".</text>
+        </svg>
+        <p>Aparece quando você abre o instalador baixado.</p>
+      </div>
+
+    </div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <span class="tag">Depois de baixar</span>
+  <div class="passos">
+    <div class="passo"><h3>Abra o arquivo</h3><p>No Windows, abra o instalador e confirme. No Mac, abra o arquivo .zip e arraste o Dudoo Lite para a pasta Aplicativos.</p></div>
+    <div class="passo"><h3>Ative a licença</h3><p>Na primeira tela, escolha "Ativar pelo código" e digite o código que você recebeu por e-mail. Se preferir, escolha o arquivo da licença que veio em anexo no mesmo e-mail.</p></div>
+    <div class="passo"><h3>Cadastre o administrador</h3><p>Use o e-mail da licença e guarde bem a senha que criar: ela protege os dados do seu negócio.</p></div>
+  </div>
+  <p class="ajuda">Qualquer dúvida no caminho, entre em contato para que possamos lhe ajudar!</p>
+</div></section>
+
+<section id="requisitos" style="padding-top:0"><div class="wrap">
+  <span class="tag">Requisitos para instalar</span>
+  <div class="passos requisitos">
+    <div class="cartao-requisito">
+      <h3>Dudoo Lite</h3>
+      <ul>
+        <li><strong>Sistema:</strong> Windows 10 ou 11 (64 bits) ou Mac (Intel ou chip Apple).</li>
+        <li><strong>Memória:</strong> 4 GB de RAM funcionam; 8 GB ou mais é o recomendado.</li>
+        <li><strong>Tela recomendada:</strong> 1366 x 768 ou maior.</li>
+        <li><strong>Espaço recomendado:</strong> cerca de 500 MB para o programa, mais os seus dados e cópias de segurança.</li>
+        <li><strong>Nuvem:</strong> uma conta de OneDrive, Dropbox, Google Drive ou iCloud.</li>
+        <li><strong>Internet:</strong> para licença, atualizações, inteligência artificial e WhatsApp.</li>
+        <li><strong>Mac:</strong> a conexão com o app do celular ainda não está disponível.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap footer-grid">
+  <div>
+    <div class="footer-mark"><img src="/baixar/logo-dudoo-lite.png" width="30" height="30" alt="Dudoo"> Dudoo<span>Lite</span></div>
+    <div class="footer-desc">Gestão para o seu negócio, criada por Eduardo Schmidt a partir do núcleo do Dudoo.</div>
+  </div>
+  <div class="footer-links">Suporte: <a href="mailto:contato@dudoo.app.br">contato@dudoo.app.br</a><br><a href="https://dudoo.app.br/termos/">Termos de uso e privacidade</a></div>
+</div></footer>
+
+<script>
+(function () {
+  var ua = navigator.userAgent || "";
+  var movel = /Android|iPhone|iPad|iPod/i.test(ua);
+  var mac = /Macintosh|Mac OS X/i.test(ua) && !movel;
+  var win = /Windows/i.test(ua);
+  // Mostra as três opções sempre, lado a lado, e destaca a do computador de quem abriu (nada baixa sozinho).
+  // Windows x Mac vem do "user agent". Apple x Intel NÃO vem dele (os Macs novos se dizem "Intel"): tenta o `architecture` do navegador (Chrome/Edge: "arm" = chip Apple) e, na falta,
+  // o nome da placa de vídeo (WebGL: "Apple M1..." = chip Apple; "Intel..."/"AMD..." = Intel). Se nenhum dos dois responder, destaca os dois Macs.
+  function destacar(id, texto) { var c = document.getElementById(id); c.classList.add("destaque"); var s = c.querySelector(".selo"); if (texto) s.textContent = texto; s.hidden = false; }
+  function chipPorGpu() {
+    try {
+      var c = document.createElement("canvas"), gl = c.getContext("webgl") || c.getContext("experimental-webgl");
+      if (!gl) return "";
+      var ext = gl.getExtension("WEBGL_debug_renderer_info"), r = String((ext && gl.getParameter(ext.UNMASKED_RENDERER_WEBGL)) || gl.getParameter(gl.RENDERER) || "");
+      if (/Apple M\d/i.test(r)) return "apple";      // "Apple GPU" sozinho (Safari) não diz se é chip Apple ou Intel: fica sem resposta e destaca os dois
+      if (/Intel|AMD|Radeon|NVIDIA|GeForce/i.test(r)) return "intel";
+    } catch (e) {}
+    return "";
+  }
+  function detectarChip() {
+    if (navigator.userAgentData && navigator.userAgentData.getHighEntropyValues) {
+      return navigator.userAgentData.getHighEntropyValues(["architecture"]).then(function (v) {
+        var a = String(v.architecture || "").toLowerCase();
+        return a === "arm" ? "apple" : a === "x86" ? "intel" : chipPorGpu();
+      }).catch(chipPorGpu);
+    }
+    return Promise.resolve(chipPorGpu());
+  }
+  if (win) destacar("cartao-windows");
+  else if (mac) detectarChip().then(function (chip) {
+    if (chip === "apple") destacar("cartao-mac-apple");
+    else if (chip === "intel") destacar("cartao-mac-intel");
+    else { destacar("cartao-mac-apple", "Talvez este"); destacar("cartao-mac-intel", "Talvez este"); }
+  });
+  // Os arquivos da versão mais recente: o nome leva a versão (Dudoo-Lite-Instalador-v3.36.0.exe, ...-Mac-Apple.zip, ...-Mac-Intel.zip); releases antigas usavam outros nomes.
+  function achar(assets, teste) { for (var i = 0; i < assets.length; i++) { if (teste(String(assets[i].name || "").toLowerCase())) return assets[i].browser_download_url; } return ""; }
+  function ehApple(n) { return /\.zip$/.test(n) && (n.indexOf("-mac-apple") >= 0 || n.indexOf("-mac-arm64") >= 0); }
+  function ehIntel(n) { return /\.zip$/.test(n) && !ehApple(n) && (n.indexOf("-mac-intel") >= 0 || n === "dudoo-lite-mac.zip" || n === "duda-lite-mac.zip"); }
+  function ehWindows(n) { return /\.exe$/.test(n); }
+  function limpa(v) { return String(v || "").replace(/^v/i, ""); }
+  // `releases` vem da mais nova para a mais antiga. Windows usa a mais nova; cada Mac usa a mais nova QUE TENHA o arquivo dele (o build do Mac sai depois do de Windows).
+  function pronto(releases) {
+    var nova = releases[0] || {}, v = document.getElementById("versao");
+    var exe = achar(nova.assets || [], ehWindows);
+    function marcarVersao(id, tag) { var el = document.getElementById(id); if (tag) { el.textContent = "Arquivo da versão " + limpa(tag); el.hidden = false; } }
+    if (exe) { document.getElementById("baixar-windows").href = exe; marcarVersao("versao-windows", nova.tag_name); }
+    if (nova.tag_name) { v.textContent = "Versão " + limpa(nova.tag_name); v.hidden = false; }
+    var avisos = [];
+    [["baixar-mac-apple", ehApple, "Apple"], ["baixar-mac-intel", ehIntel, "Intel"]].forEach(function (m) {
+      for (var i = 0; i < releases.length; i++) {
+        var url = achar(releases[i].assets || [], m[1]);
+        if (!url) continue;
+        document.getElementById(m[0]).href = url;
+        marcarVersao("versao-" + m[0].replace("baixar-", ""), releases[i].tag_name);
+        if (i > 0) avisos.push("Mac " + m[2] + ": versão " + limpa(releases[i].tag_name));
+        return;
+      }
+    });
+    if (avisos.length && nova.tag_name) {
+      var a = document.getElementById("aviso-mac");
+      a.textContent = "A versão " + limpa(nova.tag_name) + " para Mac ainda está sendo preparada. Por enquanto estes botões baixam a última versão pronta (" + avisos.join("; ") + "); o Dudoo Lite avisa quando houver uma mais nova.";
+      a.hidden = false;
+    }
+  }
+  fetch("https://api.github.com/repos/eduardoarqt-gif/Dudoo-Lite-releases/releases?per_page=30", { headers: { "Accept": "application/vnd.github+json" } })
+    .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
+    .then(function (lista) { pronto((lista || []).filter(function (r) { return !r.draft && !r.prerelease; })); })
+    .catch(function () { /* sem a API: os botões levam à página da versão mais recente, de onde se escolhe o arquivo */ });
+})();
+</script>
+</body></html>
