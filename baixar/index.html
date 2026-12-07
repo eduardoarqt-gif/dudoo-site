@@ -69,7 +69,12 @@
   .footer-desc { color:var(--text-tertiary); font-size:12.5px; margin-top:6px; max-width:340px; }
   .footer-links { font-family:var(--font-mono); font-size:11px; color:var(--text-tertiary); text-align:right; }
   .footer-links a { text-decoration:none; border-bottom:1px solid var(--border); }
-  @media (max-width:820px) { .opcoes, .passos { grid-template-columns:1fr; } .hero { padding:52px 0 44px; } }
+  .passos.requisitos { grid-template-columns:repeat(2, 1fr); }
+  .cartao-requisito { background:var(--surface); border:1px solid var(--border); border-radius:6px; padding:22px 22px 20px; }
+  .cartao-requisito h3 { font-size:19px; margin:0 0 12px; }
+  .cartao-requisito ul { margin:0; padding-left:18px; font-size:14px; color:var(--text-secondary); }
+  .cartao-requisito li { margin:0 0 6px; }
+  @media (max-width:820px) { .passos.requisitos, .opcoes, .passos { grid-template-columns:1fr; } .hero { padding:52px 0 44px; } }
 </style></head>
 <body>
 <nav class="nav"><div class="nav-inner">
@@ -197,6 +202,36 @@
     <div class="passo"><h3>Cadastre o administrador</h3><p>Use o e-mail da licença e guarde bem a senha que criar: ela protege os dados do seu negócio.</p></div>
   </div>
   <p class="ajuda">Qualquer dúvida no caminho, entre em contato para que possamos lhe ajudar!</p>
+</div></section>
+
+<section id="requisitos" style="padding-top:0"><div class="wrap">
+  <span class="tag">Requisitos para instalar</span>
+  <div class="passos requisitos">
+    <div class="cartao-requisito">
+      <h3>Dudoo Lite</h3>
+      <ul>
+        <li><strong>Sistema:</strong> Windows 10 ou 11 (64 bits) ou Mac (Intel ou chip Apple).</li>
+        <li><strong>Memória:</strong> 4 GB de RAM funcionam; 8 GB ou mais é o recomendado.</li>
+        <li><strong>Tela recomendada:</strong> 1366 x 768 ou maior.</li>
+        <li><strong>Espaço recomendado:</strong> cerca de 500 MB para o programa, mais os seus dados e cópias de segurança.</li>
+        <li><strong>Nuvem:</strong> uma conta de OneDrive, Dropbox, Google Drive ou iCloud.</li>
+        <li><strong>Internet:</strong> para licença, atualizações, inteligência artificial e WhatsApp.</li>
+        <li><strong>Mac:</strong> a conexão com o app do celular ainda não está disponível.</li>
+      </ul>
+    </div>
+    <div class="cartao-requisito">
+      <h3>Dudoo Arq</h3>
+      <ul>
+        <li><strong>Sistema:</strong> Windows 10 ou 11 (64 bits). Não roda em Mac.</li>
+        <li><strong>Memória recomendada:</strong> 8 GB de RAM ou mais.</li>
+        <li><strong>Tela recomendada:</strong> 1366 x 768 ou maior.</li>
+        <li><strong>Espaço recomendado:</strong> cerca de 1 GB para o programa, mais os projetos.</li>
+        <li><strong>Nuvem:</strong> Dropbox, onde ficam os dados.</li>
+        <li><strong>Internet:</strong> para licença, atualizações, inteligência artificial, WhatsApp, Portal do Cliente e Dropbox.</li>
+        <li><strong>iPad e iPhone:</strong> um navegador atual para o Dudoo Web.</li>
+      </ul>
+    </div>
+  </div>
 </div></section>
 
 <footer><div class="wrap footer-grid">
